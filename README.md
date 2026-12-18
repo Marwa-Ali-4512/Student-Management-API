@@ -123,3 +123,4 @@ Use Swagger UI to explore endpoints, send requests, and view responses.
 
 The objective of this project is to understand backend development, REST API architecture, database integration, CRUD operations, and API testing using Python technologies.
 
+
